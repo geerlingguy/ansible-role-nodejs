@@ -16,6 +16,7 @@
     owner: root
     group: root
     mode: '0444'
+    force: true  # Replace an outdated copy of the key.
   register: node_signing_key
 
 - name: Add NodeSource repositories for Node.js.
